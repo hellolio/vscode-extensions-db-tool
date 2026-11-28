@@ -1,0 +1,120 @@
+.rg-header-cell {
+  background-color: #1d1f1e !important;
+  color: #909dc3 !important;
+  font-weight: 600;
+  border-top: none !important;
+  border-right: 2px solid #666 !important;
+  border-bottom: 1px solid #666 !important;
+}
+.rg-header-cell:first-child  {
+  border-left: 2px solid #666 !important;
+}
+
+.rg-text-cell {
+  color: antiquewhite !important;
+  border-right: 2px solid #666 !important;
+  border-bottom: 1px solid #666 !important;
+}
+
+.rg-cell[data-cell-colidx="0"] {
+  border-left: 2px solid #666 !important;
+}
+.rg-celleditor, .rg-input {
+  background: #38393b !important;
+}
+
+.app-container {
+  height: 450px;
+}
+
+.filter-row {
+  display: flex;
+  background-color: #1d1f1e;
+  border-bottom: 1px dashed #666;
+  border-top: 1px solid #666 !important;
+}
+/* 
+.toolbar-divider {
+  height: 1px;
+  background-color: #5d6469;
+} */
+
+.filter-cell {
+  width: 150px;
+  position: relative;
+  box-sizing: border-box;
+  border-right: 2px solid #666 !important;
+}
+.filter-cell:first-child  {
+  border-left: 2px solid #666 !important;
+}
+
+.filter-icon {
+  position: absolute;
+  left: 6px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #909dc3;
+  pointer-events: none;
+  width: 14px;
+  height: 14px;
+}
+
+.filter-input {
+  width: 100%;
+  height: 30px;
+  border: none;
+  padding: 0 8px 0 26px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #909dc3;
+  background-color: transparent;
+  box-sizing: border-box;
+  outline: none;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-bottom: 2px;
+  background-color: transparent;
+}
+
+.toolbar-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  background-color: transparent;
+  color: #909dc3;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  outline: none;
+  transition: transform 0.1s ease;
+}
+
+.toolbar-btn:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+.toolbar-btn::-moz-focus-inner {
+  border: 0;
+}
+
+.toolbar-btn svg {
+  width: 18px;
+  height: 18px;
+}
+
+.toolbar-btn:hover {
+  background-color: rgba(144, 157, 195, 0.15);
+}
+
+.toolbar-btn:active {
+  transform: scale(0.9);
+}

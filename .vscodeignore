@@ -9,3 +9,16 @@ vsc-extension-quickstart.md
 **/*.map
 **/*.ts
 **/.vscode-test.*
+
+# webview 子项目：只保留 dist 构建产物，源码与依赖不进包
+media/tableView/edit-html-like-excel/node_modules/**
+media/tableView/edit-html-like-excel/src/**
+media/tableView/edit-html-like-excel/public/**
+media/tableView/edit-html-like-excel/package-lock.json
+media/tableView/edit-html-like-excel/package.json
+media/tableView/edit-html-like-excel/tsconfig*.json
+media/tableView/edit-html-like-excel/vite.config.ts
+media/tableView/edit-html-like-excel/eslint.config.js
+media/tableView/edit-html-like-excel/index.html
+media/tableView/edit-html-like-excel/README.md
+media/tableView/edit-html-like-excel/.gitignore
