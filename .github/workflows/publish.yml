@@ -1,0 +1,41 @@
+name: Publish Extension
+
+on:
+  workflow_dispatch:
+    inputs:
+      pre_release:
+        description: 'Publish as pre-release'
+        type: boolean
+        default: false
+  push:
+    tags:
+      - 'v*'
+
+concurrency:
+  group: publish-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Publish
+        run: |
+          FLAGS="--oidc --no-dependencies --skip-duplicate"
+          if [ "${{ inputs.pre_release }}" = "true" ]; then
+            FLAGS="$FLAGS --pre-release"
+          fi
+          npx --yes @vscode/vsce publish $FLAGS
